@@ -45,7 +45,8 @@ environment variables, not the file):
 | Variable | Default | Purpose |
 |---|---|---|
 | `PORT` | `8788` | Port to listen on |
-| `COINGECKO_API_KEY` | *(unset)* | Optional CoinGecko demo/analyst key, sent as the `x-cg-demo-api-key` header. The app works fully without it. |
+| `COINGECKO_API_KEY` | *(unset)* | Optional CoinGecko API key. The app works fully without it; a key only raises rate limits. |
+| `COINGECKO_API_TIER` | `demo` | Tier of the key above: `demo` (Demo/free keys — public host, `x-cg-demo-api-key` header) or `pro` (Analyst/paid keys — `pro-api.coingecko.com`, `x-cg-pro-api-key` header). The Analyst key issued for this hackathon is a **pro**-tier key. |
 | `SOLANA_RPC_URL` | `https://api.mainnet-beta.solana.com` | Solana JSON-RPC endpoint |
 | `DATA_DIR` | `./data` | Where the mint cache and premium snapshots are stored |
 | `SNAPSHOTS_PATH` | *(unset)* | Direct path to the snapshots JSON file; overrides `DATA_DIR` |
@@ -66,6 +67,11 @@ all token market data come from it:
   coins, one call at a time, results cached permanently on disk) to obtain each
   xStock's contract/platform addresses — including its **Solana mint address**,
   which keys all of the on-chain data below.
+
+Both calls retry inside the refresh cycle on HTTP 429/5xx (waits of 15 s,
+30 s, 60 s, honouring `Retry-After`) and every upstream failure is logged
+with its status and URL — public-API throttling, which hits datacenter IPs
+hardest, delays data but can never stall the pipeline or blank the page.
 
 Underlying equity prices come from Yahoo Finance's public chart API
 (`regularMarketPrice`: live during US hours, last close otherwise), which is the
@@ -98,7 +104,13 @@ lib/solana.js        mainnet JSON-RPC: token supply, largest accounts
 lib/state.js         refresh cycles, caching, premium snapshots, payload builder
 public/              vanilla HTML/CSS/JS dashboard (no build step)
 data/                runtime caches: mints.json, snapshots.json (git-ignored)
+seed/seed.json       committed cold-start snapshot of a real /api/assets payload
 ```
+
+Cold start: a fresh deploy has no caches, so the seed snapshot is loaded as
+the initial state **with its original timestamps** — the table renders real
+numbers immediately, badged **stale**, until the first successful live fetch
+replaces them. The page never renders empty.
 
 Refresh cadence: prices every 120 s (one CoinGecko call + batched Yahoo calls),
 Solana data every 10 min, premium snapshots every 5 min into `snapshots.json`
