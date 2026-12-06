@@ -1,0 +1,1124 @@
+{
+  "generatedAt": "2026-12-06T18:47:18.354Z",
+  "market": {
+    "open": false,
+    "nyTime": "Sun 13:47 ET"
+  },
+  "pricesAsOf": "2026-12-06T18:45:36.417Z",
+  "sources": {
+    "coingecko": {
+      "lastOk": "2026-12-06T18:45:36.437Z",
+      "lastError": null,
+      "stale": false
+    },
+    "yahoo": {
+      "lastOk": "2026-12-06T18:45:43.322Z",
+      "lastError": null,
+      "stale": false
+    },
+    "solana": {
+      "lastOk": "2026-12-06T18:46:10.119Z",
+      "lastError": null,
+      "stale": false
+    }
+  },
+  "assets": [
+    {
+      "id": "nvidia-xstock",
+      "name": "NVIDIA xStock",
+      "symbol": "NVDAX",
+      "image": "https://coin-images.coingecko.com/coins/images/55633/large/Ticker_NVDA__Company_Name_NVIDIA_Corp__size_200x200_2x.png?1746862704",
+      "tokenPrice": 140.89,
+      "change24hPct": 6.22822,
+      "volume24h": 10337335,
+      "marketCap": 126307763,
+      "underlyingTicker": "NVDA",
+      "underlying": {
+        "ticker": "NVDA",
+        "price": 138.81,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:01.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": 1.4984511202362771,
+      "solana": {
+        "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+        "supply": 530416.97969245,
+        "supplyAt": "2026-12-06T18:45:44.010Z",
+        "top20SharePct": null,
+        "holdersAt": null,
+        "holdersError": "Solana RPC getTokenLargestAccounts: Too many requests for a specific RPC call"
+      },
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": 1.3183488221309547
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": 1.1094301563287834
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": 1.4984511202362771
+        }
+      ]
+    },
+    {
+      "id": "strategy-pp-variable-xstock",
+      "name": "Strategy PP Variable xStock",
+      "symbol": "STRCX",
+      "image": "https://coin-images.coingecko.com/coins/images/71033/large/Ticker_STRCx__Company_Name_Strategy_PP_Variable__size_200x200.png?1765380234",
+      "tokenPrice": 87.77,
+      "change24hPct": 1.13382,
+      "volume24h": 151542,
+      "marketCap": 93428458,
+      "underlyingTicker": "STRC",
+      "underlying": {
+        "ticker": "STRC",
+        "price": 87.06,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:00.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": 0.8155295198713386,
+      "solana": {
+        "mint": "Xs78JED6PFZxWc2wCEPspZW9kL3Se5J7L5TChKgsidH",
+        "supply": 522160.17400146,
+        "supplyAt": "2026-12-06T18:45:45.406Z",
+        "top20SharePct": null,
+        "holdersAt": null,
+        "holdersError": "fetch failed"
+      },
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": 1.274982770503108
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": 1.2864691017689056
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": 0.8155295198713386
+        }
+      ]
+    },
+    {
+      "id": "circle-xstock",
+      "name": "Circle xStock",
+      "symbol": "CRCLX",
+      "image": "https://coin-images.coingecko.com/coins/images/66918/large/CRCLx.png?1751052233",
+      "tokenPrice": 44.41,
+      "change24hPct": 5.0775,
+      "volume24h": 15383278,
+      "marketCap": 92569007,
+      "underlyingTicker": "CRCL",
+      "underlying": {
+        "ticker": "CRCL",
+        "price": 44.7,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:02.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": -0.6487695749440858,
+      "solana": {
+        "mint": "XsueG8BtpquVJX9LVLLEGuViXUungE6WmK5YZ3p3bd1",
+        "supply": 1113378.40090592,
+        "supplyAt": "2026-12-06T18:45:46.829Z",
+        "top20SharePct": null,
+        "holdersAt": null,
+        "holdersError": "Solana RPC getTokenLargestAccounts: Too many requests for a specific RPC call"
+      },
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": -0.514541387024614
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": -0.5592841163310935
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": -0.6487695749440858
+        }
+      ]
+    },
+    {
+      "id": "sp500-xstock",
+      "name": "SP500 xStock",
+      "symbol": "SPYX",
+      "image": "https://coin-images.coingecko.com/coins/images/66695/large/Ticker_SPX__Company_Name_SP500__size_200x200_2x.png?1750266819",
+      "tokenPrice": 730.03,
+      "change24hPct": 0.51104,
+      "volume24h": 3436910,
+      "marketCap": 82790882,
+      "underlyingTicker": "SPY",
+      "underlying": {
+        "ticker": "SPY",
+        "price": 728.08,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:00.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": 0.2678277112405203,
+      "solana": {
+        "mint": "XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W",
+        "supply": 95942.03173707,
+        "supplyAt": "2026-12-06T18:45:48.350Z",
+        "top20SharePct": null,
+        "holdersAt": null,
+        "holdersError": "Solana RPC getTokenLargestAccounts: Too many requests for a specific RPC call"
+      },
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": 0.29117679375891825
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": 0.2678277112405203
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": 0.2678277112405203
+        }
+      ]
+    },
+    {
+      "id": "nasdaq-xstock",
+      "name": "Nasdaq xStock",
+      "symbol": "QQQX",
+      "image": "https://coin-images.coingecko.com/coins/images/66696/large/QQQx.png?1750266952",
+      "tokenPrice": 658.53,
+      "change24hPct": 0.86821,
+      "volume24h": 3296858,
+      "marketCap": 81057934,
+      "underlyingTicker": "QQQ",
+      "underlying": {
+        "ticker": "QQQ",
+        "price": 654.41,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:01.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": 0.6295747314374767,
+      "solana": {
+        "mint": "Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ",
+        "supply": 84650.90501514,
+        "supplyAt": "2026-12-06T18:45:49.749Z",
+        "top20SharePct": null,
+        "holdersAt": null,
+        "holdersError": "Solana RPC getTokenLargestAccounts: Too many requests for a specific RPC call"
+      },
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": 0.6555523295793231
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": 0.5241362448617837
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": 0.6295747314374767
+        }
+      ]
+    },
+    {
+      "id": "spacex-xstocks",
+      "name": "SpaceX xStock",
+      "symbol": "SPCXX",
+      "image": "https://coin-images.coingecko.com/coins/images/102173688/large/SPCXx.png?1780961372",
+      "tokenPrice": 133.76,
+      "change24hPct": 1.29832,
+      "volume24h": 2131149,
+      "marketCap": 78189563,
+      "underlyingTicker": null,
+      "underlying": null,
+      "underlyingNote": "Private company — no public underlying exists, so no premium is shown.",
+      "premiumPct": null,
+      "solana": {
+        "mint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+        "supply": 559966.22910952,
+        "supplyAt": "2026-12-06T18:45:51.369Z",
+        "top20SharePct": null,
+        "holdersAt": null,
+        "holdersError": "Solana RPC getTokenLargestAccounts: Too many requests for a specific RPC call"
+      },
+      "history": []
+    },
+    {
+      "id": "microstrategy-xstock",
+      "name": "MicroStrategy xStock",
+      "symbol": "MSTRX",
+      "image": "https://coin-images.coingecko.com/coins/images/55631/large/Ticker_MSTR__Company_Name_MicroStrategy__size_200x200_2x.png?1746862528",
+      "tokenPrice": 62.9,
+      "change24hPct": 9.82316,
+      "volume24h": 6237960,
+      "marketCap": 76702956,
+      "underlyingTicker": "MSTR",
+      "underlying": {
+        "ticker": "MSTR",
+        "price": 64.4,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:01.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": -2.329192546583858,
+      "solana": {
+        "mint": "XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
+        "supply": 860114.93302154,
+        "supplyAt": "2026-12-06T18:45:52.927Z",
+        "top20SharePct": null,
+        "holdersAt": null,
+        "holdersError": "Solana RPC getTokenLargestAccounts: Too many requests for a specific RPC call"
+      },
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": -2.158385093167714
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": -2.018633540372672
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": -2.329192546583858
+        }
+      ]
+    },
+    {
+      "id": "tesla-xstock",
+      "name": "Tesla xStock",
+      "symbol": "TSLAX",
+      "image": "https://coin-images.coingecko.com/coins/images/55638/large/Ticker_TSLA__Company_Name_Tesla_Inc.__size_200x200_2x.png?1746863299",
+      "tokenPrice": 413.51,
+      "change24hPct": 1.2243,
+      "volume24h": 8707372,
+      "marketCap": 68247677,
+      "underlyingTicker": "TSLA",
+      "underlying": {
+        "ticker": "TSLA",
+        "price": 410.65,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:01.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": 0.6964568367222812,
+      "solana": {
+        "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+        "supply": 229632.65472289,
+        "supplyAt": "2026-12-06T18:45:54.371Z",
+        "top20SharePct": null,
+        "holdersAt": null,
+        "holdersError": "fetch failed"
+      },
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": 0.5357360282479018
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": 0.6380129063679574
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": 0.6964568367222812
+        }
+      ]
+    },
+    {
+      "id": "alphabet-xstock",
+      "name": "Alphabet xStock",
+      "symbol": "GOOGLX",
+      "image": "https://coin-images.coingecko.com/coins/images/55610/large/Ticker_GOOG__Company_Name_Alphabet_Inc.__size_200x200_2x.png?1746858803",
+      "tokenPrice": 287.79,
+      "change24hPct": 1.89232,
+      "volume24h": 2708551,
+      "marketCap": 66777441,
+      "underlyingTicker": "GOOGL",
+      "underlying": {
+        "ticker": "GOOGL",
+        "price": 285.39,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:01.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": 0.8409544833386073,
+      "solana": {
+        "mint": "XsCPL9dNWBMvFtTmwcCA5v3xWPSMEBCszbQdiLLq6aN",
+        "supply": 160870.16979064,
+        "supplyAt": "2026-12-06T18:45:55.802Z",
+        "top20SharePct": null,
+        "holdersAt": null,
+        "holdersError": "fetch failed"
+      },
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": 0.38894144854411117
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": 0.7183152878517118
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": 0.8409544833386073
+        }
+      ]
+    },
+    {
+      "id": "anthropic-xstock",
+      "name": "Anthropic xStock",
+      "symbol": "ANTX",
+      "image": "https://coin-images.coingecko.com/coins/images/102180104/large/ANTx.png?1793861573",
+      "tokenPrice": 127.07,
+      "change24hPct": -0.7635,
+      "volume24h": 4729834,
+      "marketCap": 28394406,
+      "underlyingTicker": null,
+      "underlying": null,
+      "underlyingNote": "Private company — no public underlying exists, so no premium is shown.",
+      "premiumPct": null,
+      "solana": {
+        "mint": "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL",
+        "supply": 15000099.9884518,
+        "supplyAt": "2026-12-06T18:45:57.344Z",
+        "top20SharePct": null,
+        "holdersAt": null,
+        "holdersError": "Solana RPC getTokenLargestAccounts: Too many requests for a specific RPC call"
+      },
+      "history": []
+    },
+    {
+      "id": "intel-xstock",
+      "name": "Intel xStock",
+      "symbol": "INTCX",
+      "image": "https://coin-images.coingecko.com/coins/images/55615/large/Ticker_INTC__Company_Name_Intel_Corp__size_200x200_2x.png?1746858925",
+      "tokenPrice": 58.76,
+      "change24hPct": 3.5442,
+      "volume24h": 37285,
+      "marketCap": 28051146,
+      "underlyingTicker": "INTC",
+      "underlying": {
+        "ticker": "INTC",
+        "price": 58.51,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:01.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": 0.4272773884806069,
+      "solana": {
+        "mint": "XshPgPdXFRWB8tP1j82rebb2Q9rPgGX37RuqzohmArM",
+        "supply": 416351.10150916,
+        "supplyAt": "2026-12-06T18:45:58.713Z",
+        "top20SharePct": null,
+        "holdersAt": null,
+        "holdersError": "Solana RPC getTokenLargestAccounts: Too many requests for a specific RPC call"
+      },
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": -0.23927533754913854
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": -0.23927533754913854
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": 0.4272773884806069
+        }
+      ]
+    },
+    {
+      "id": "sandisk-corporation-xstock",
+      "name": "Sandisk Corporation xStock",
+      "symbol": "SNDKX",
+      "image": "https://coin-images.coingecko.com/coins/images/102172849/large/sndkx.png?1776231942",
+      "tokenPrice": 98.43,
+      "change24hPct": null,
+      "volume24h": 929.12,
+      "marketCap": 23490020,
+      "underlyingTicker": "SNDK",
+      "underlying": {
+        "ticker": "SNDK",
+        "price": 102.46,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:00.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": -3.9332422408744794,
+      "solana": {
+        "mint": "Xswbpc8UqU6e1j9QZEWCjBMjyvz4twqD7PCy6j2e7jj",
+        "supply": 336627.71690256,
+        "supplyAt": "2026-12-06T18:46:00.198Z",
+        "top20SharePct": null,
+        "holdersAt": null,
+        "holdersError": "Solana RPC getTokenLargestAccounts: Too many requests for a specific RPC call"
+      },
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": -3.9332422408744794
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": -3.9332422408744794
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": -3.9332422408744794
+        }
+      ]
+    },
+    {
+      "id": "apple-xstock",
+      "name": "Apple xStock",
+      "symbol": "AAPLX",
+      "image": "https://coin-images.coingecko.com/coins/images/55586/large/Ticker_AAPL__Company_Name_Apple_Inc.__size_200x200_2x.png?1746807196",
+      "tokenPrice": 347.25,
+      "change24hPct": -0.50902,
+      "volume24h": 8712737,
+      "marketCap": 12736531,
+      "underlyingTicker": "AAPL",
+      "underlying": {
+        "ticker": "AAPL",
+        "price": 345.87,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:01.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": 0.3989938416167904,
+      "solana": {
+        "mint": "XsbEhLAtcf6HdfpFZ5xEMdqW8nfAvcsP5bdudRLJzJp",
+        "supply": 154344.82179895,
+        "supplyAt": "2026-12-06T18:46:01.777Z",
+        "top20SharePct": null,
+        "holdersAt": null,
+        "holdersError": "Solana RPC getTokenLargestAccounts: Too many requests for a specific RPC call"
+      },
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": 0.4163413999479504
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": 0.3498424263451483
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": 0.3989938416167904
+        }
+      ]
+    },
+    {
+      "id": "sk-hynix-xstock",
+      "name": "SK Hynix xStock",
+      "symbol": "SKHYX",
+      "image": "https://coin-images.coingecko.com/coins/images/102174327/large/SKHYx.png?1783238310",
+      "tokenPrice": 135.23,
+      "change24hPct": 1.99658,
+      "volume24h": 13106.53,
+      "marketCap": 11519086,
+      "underlyingTicker": "000660.KS",
+      "underlying": {
+        "ticker": "000660.KS",
+        "price": 1253000,
+        "currency": "KRW",
+        "asOf": "2026-12-04T06:30:10.000Z"
+      },
+      "underlyingNote": "Underlying trades in a non-USD currency; premium against the USD token price is not computed.",
+      "premiumPct": null,
+      "solana": {
+        "mint": "XsnhgGRQwhExfS2bmWzR6EYddKGPRGDEjeJsatkmKqU",
+        "supply": 128744.04463914,
+        "supplyAt": "2026-12-06T18:46:03.245Z",
+        "top20SharePct": null,
+        "holdersAt": null,
+        "holdersError": "fetch failed"
+      },
+      "history": []
+    },
+    {
+      "id": "wrapped-sp500-xstock",
+      "name": "Wrapped SP500 xStock",
+      "symbol": "WSPYX",
+      "image": "https://coin-images.coingecko.com/coins/images/102179483/large/wspyx.png?1791952080",
+      "tokenPrice": 736.44,
+      "change24hPct": 0.63537,
+      "volume24h": 350052,
+      "marketCap": 10311582,
+      "underlyingTicker": "SPY",
+      "underlying": {
+        "ticker": "SPY",
+        "price": 728.08,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:00.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": 1.148225469728592,
+      "solana": null,
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": 0.9985166465223516
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": 1.025986155367531
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": 1.148225469728592
+        }
+      ]
+    },
+    {
+      "id": "coinbase-xstock",
+      "name": "Coinbase xStock",
+      "symbol": "COINX",
+      "image": "https://coin-images.coingecko.com/coins/images/55602/large/Ticker_COIN__Company_Name_Coinbase__size_200x200_2x.png?1746858187",
+      "tokenPrice": 90.01,
+      "change24hPct": 5.8131,
+      "volume24h": 12062639,
+      "marketCap": 9991495,
+      "underlyingTicker": "COIN",
+      "underlying": {
+        "ticker": "COIN",
+        "price": 91.32,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:01.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": -1.4345159877354186,
+      "solana": {
+        "mint": "Xs7ZdzSHLU9ftNJsii5fCeJhoRWSC32SQGzGQtePxNu",
+        "supply": 191003.77969568,
+        "supplyAt": "2026-12-06T18:46:04.760Z",
+        "top20SharePct": null,
+        "holdersAt": null,
+        "holdersError": "Solana RPC getTokenLargestAccounts: Too many requests for a specific RPC call"
+      },
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": -1.3359614542268972
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": -1.3469119579500588
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": -1.4345159877354186
+        }
+      ]
+    },
+    {
+      "id": "amazon-xstock",
+      "name": "Amazon xStock",
+      "symbol": "AMZNX",
+      "image": "https://coin-images.coingecko.com/coins/images/55590/large/Ticker_AMZN__Company_Name_Amazon.com_Inc.__size_200x200_2x.png?1746809003",
+      "tokenPrice": 255.31,
+      "change24hPct": 1.07767,
+      "volume24h": 4647976,
+      "marketCap": 9982538,
+      "underlyingTicker": "AMZN",
+      "underlying": {
+        "ticker": "AMZN",
+        "price": 254.52,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:01.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": 0.3103881816753029,
+      "solana": {
+        "mint": "Xs3eBt7uRfJX8QUs4suhyU8p2M6DoUDrJyWBa8LLZsg",
+        "supply": 172293.78429511,
+        "supplyAt": "2026-12-06T18:46:06.288Z",
+        "top20SharePct": null,
+        "holdersAt": null,
+        "holdersError": "fetch failed"
+      },
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": -0.031431714600038685
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": -0.02750275027503246
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": 0.3103881816753029
+        }
+      ]
+    },
+    {
+      "id": "gold-xstock",
+      "name": "Gold xStock",
+      "symbol": "GLDX",
+      "image": "https://coin-images.coingecko.com/coins/images/66699/large/Ticker_GLD__Company_Name_Gold__size_200x200_2x.png?1750267259",
+      "tokenPrice": 348.2,
+      "change24hPct": 0.43462,
+      "volume24h": 741049,
+      "marketCap": 9949248,
+      "underlyingTicker": "GLD",
+      "underlying": {
+        "ticker": "GLD",
+        "price": 346.91,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:00.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": 0.37185437145079714,
+      "solana": {
+        "mint": "Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
+        "supply": 116264.98369905,
+        "supplyAt": "2026-12-06T18:46:07.747Z",
+        "top20SharePct": null,
+        "holdersAt": null,
+        "holdersError": "Solana RPC getTokenLargestAccounts: Too many requests for a specific RPC call"
+      },
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": 0.36608918739731156
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": 0.3487936352367882
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": 0.37185437145079714
+        }
+      ]
+    },
+    {
+      "id": "meta-xstock",
+      "name": "Meta xStock",
+      "symbol": "METAX",
+      "image": "https://coin-images.coingecko.com/coins/images/55628/large/Ticker_META__Company_Name_Meta_Platforms_Inc.__size_200x200_2x.png?1746862467",
+      "tokenPrice": 625.4,
+      "change24hPct": 0.84596,
+      "volume24h": 4555148,
+      "marketCap": 9024075,
+      "underlyingTicker": "META",
+      "underlying": {
+        "ticker": "META",
+        "price": 625.7,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:01.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": -0.04794630014385293,
+      "solana": {
+        "mint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
+        "supply": 72582.49374628,
+        "supplyAt": "2026-12-06T18:46:09.214Z",
+        "top20SharePct": null,
+        "holdersAt": null,
+        "holdersError": "fetch failed"
+      },
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": 0.06073198018219372
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": 0.047946300143841825
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": -0.04794630014385293
+        }
+      ]
+    },
+    {
+      "id": "wrapped-nasdaq-xstock",
+      "name": "Wrapped Nasdaq xStock",
+      "symbol": "WQQQX",
+      "image": "https://coin-images.coingecko.com/coins/images/102179491/large/wqqqx.png?1791956037",
+      "tokenPrice": 661.66,
+      "change24hPct": 1.08112,
+      "volume24h": 696382,
+      "marketCap": 8497159,
+      "underlyingTicker": "QQQ",
+      "underlying": {
+        "ticker": "QQQ",
+        "price": 654.41,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:01.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": 1.1078681560489523,
+      "solana": null,
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": 0.9046316529393028
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": 0.8801821488057859
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": 1.1078681560489523
+        }
+      ]
+    },
+    {
+      "id": "robinhood-xstock",
+      "name": "Robinhood xStock",
+      "symbol": "HOODX",
+      "image": "https://coin-images.coingecko.com/coins/images/55613/large/Ticker_HOOD__Company_Name_Robinhood__size_200x200_2x.png?1746858880",
+      "tokenPrice": 68.99,
+      "change24hPct": 2.87644,
+      "volume24h": 4438914,
+      "marketCap": 8026615,
+      "underlyingTicker": "HOOD",
+      "underlying": {
+        "ticker": "HOOD",
+        "price": 69.06,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:00.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": -0.10136113524472634,
+      "solana": null,
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": -0.02896032435563134
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": -0.04344048653345256
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": -0.10136113524472634
+        }
+      ]
+    },
+    {
+      "id": "tqqq-xstock",
+      "name": "TQQQ xStock",
+      "symbol": "TQQQX",
+      "image": "https://coin-images.coingecko.com/coins/images/66700/large/TQQQx.png?1750267277",
+      "tokenPrice": 47.33,
+      "change24hPct": null,
+      "volume24h": 11452.34,
+      "marketCap": 7026690,
+      "underlyingTicker": "TQQQ",
+      "underlying": {
+        "ticker": "TQQQ",
+        "price": 49.39,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:01.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": -4.170884794492813,
+      "solana": null,
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": -4.170884794492813
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": -4.170884794492813
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": -4.170884794492813
+        }
+      ]
+    },
+    {
+      "id": "microsoft-xstock",
+      "name": "Microsoft xStock",
+      "symbol": "MSFTX",
+      "image": "https://coin-images.coingecko.com/coins/images/55630/large/Ticker_MSFT__Company_Name_Microsoft_Inc.__size_200x200_2x.png?1746862508",
+      "tokenPrice": 451.44,
+      "change24hPct": 1.00412,
+      "volume24h": 754709,
+      "marketCap": 6985791,
+      "underlyingTicker": "MSFT",
+      "underlying": {
+        "ticker": "MSFT",
+        "price": 450,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:01.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": 0.32000000000000917,
+      "solana": null,
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": 0.47111111111111104
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": 0.6688888888888966
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": 0.32000000000000917
+        }
+      ]
+    },
+    {
+      "id": "amd-xstock",
+      "name": "AMD xStock",
+      "symbol": "AMDX",
+      "image": "https://coin-images.coingecko.com/coins/images/69642/large/Ticker_AMDx__Company_Name_AMD__size_200x200.png?1759233775",
+      "tokenPrice": 458.48,
+      "change24hPct": 1.87818,
+      "volume24h": 580634,
+      "marketCap": 6933153,
+      "underlyingTicker": "AMD",
+      "underlying": {
+        "ticker": "AMD",
+        "price": 451.14,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:01.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": 1.6269894046194056,
+      "solana": null,
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": 1.028505563683102
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": 0.9354080773152473
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": 1.6269894046194056
+        }
+      ]
+    },
+    {
+      "id": "marvell-xstock",
+      "name": "Marvell xStock",
+      "symbol": "MRVLX",
+      "image": "https://coin-images.coingecko.com/coins/images/55650/large/Ticker_MRVL__Company_Name_SP500__size_200x200_2x.png?1746864281",
+      "tokenPrice": 153.99,
+      "change24hPct": 3.14071,
+      "volume24h": 30.46,
+      "marketCap": 6131433,
+      "underlyingTicker": "MRVL",
+      "underlying": {
+        "ticker": "MRVL",
+        "price": 151.91,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:01.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": 1.369231781976188,
+      "solana": null,
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": -1.6852083470475954
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": -1.6852083470475954
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": 1.369231781976188
+        }
+      ]
+    },
+    {
+      "id": "broadcom-xstock",
+      "name": "Broadcom xStock",
+      "symbol": "AVGOX",
+      "image": "https://coin-images.coingecko.com/coins/images/55592/large/Ticker_AVGO__Company_Name_Broadcom_Inc.__size_200x200_2x.png?1746809042",
+      "tokenPrice": 318.99,
+      "change24hPct": 1.26977,
+      "volume24h": 16593.94,
+      "marketCap": 5619416,
+      "underlyingTicker": "AVGO",
+      "underlying": {
+        "ticker": "AVGO",
+        "price": 317.18,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:00.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": 0.5706538873825551,
+      "solana": null,
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": 0.17655589885869905
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": 0.15448641150135334
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": 0.5706538873825551
+        }
+      ]
+    },
+    {
+      "id": "tsmc-xstock",
+      "name": "TSMC xStock",
+      "symbol": "TSMX",
+      "image": "https://coin-images.coingecko.com/coins/images/69641/large/Ticker_TSMx__Company_Name_TSMC__size_200x200.png?1759233773",
+      "tokenPrice": 359.41,
+      "change24hPct": 1.94968,
+      "volume24h": 36.82,
+      "marketCap": 5245583,
+      "underlyingTicker": "TSM",
+      "underlying": {
+        "ticker": "TSM",
+        "price": 358.41,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:02.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": 0.27901007226360797,
+      "solana": null,
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": -1.9781814123489894
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": -1.9781814123489894
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": 0.27901007226360797
+        }
+      ]
+    },
+    {
+      "id": "wrapped-nvidia-xstock",
+      "name": "Wrapped NVIDIA xStock",
+      "symbol": "WNVDAX",
+      "image": "https://coin-images.coingecko.com/coins/images/55770/large/Ticker_NVDA__Company_Name_NVIDIA_Corp__size_200x200_2x.png?1747330806",
+      "tokenPrice": 141.38,
+      "change24hPct": 6.12617,
+      "volume24h": 1553593,
+      "marketCap": 4143367,
+      "underlyingTicker": "NVDA",
+      "underlying": {
+        "ticker": "NVDA",
+        "price": 138.81,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:01.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": 1.8514516245227153,
+      "solana": null,
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": 1.2391038109646368
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": 1.2895324544341058
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": 1.8514516245227153
+        }
+      ]
+    },
+    {
+      "id": "oracle-xstock",
+      "name": "Oracle xStock",
+      "symbol": "ORCLX",
+      "image": "https://coin-images.coingecko.com/coins/images/55653/large/Ticker_ORCL__Company_Name_SP500__size_200x200_2x.png?1746864334",
+      "tokenPrice": 95.75,
+      "change24hPct": -0.28427,
+      "volume24h": 573.56,
+      "marketCap": 3630182,
+      "underlyingTicker": "ORCL",
+      "underlying": {
+        "ticker": "ORCL",
+        "price": 97.52,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:03:14.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": -1.8150123051681621,
+      "solana": null,
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": -1.8150123051681621
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": -1.8150123051681621
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": -1.8150123051681621
+        }
+      ]
+    },
+    {
+      "id": "bitmine-xstock",
+      "name": "Bitmine xStock",
+      "symbol": "BMNRX",
+      "image": "https://coin-images.coingecko.com/coins/images/69618/large/Ticker_BMNRx__Company_Name_Bitmine_xStock__size_200x200.png?1759233186",
+      "tokenPrice": 12.25,
+      "change24hPct": 11.01452,
+      "volume24h": 483.51,
+      "marketCap": 3068535,
+      "underlyingTicker": "BMNR",
+      "underlying": {
+        "ticker": "BMNR",
+        "price": 12.27,
+        "currency": "USD",
+        "asOf": "2026-12-04T21:00:02.000Z"
+      },
+      "underlyingNote": null,
+      "premiumPct": -0.16299918500407573,
+      "solana": null,
+      "history": [
+        {
+          "ts": "2026-12-06T17:56:50.302Z",
+          "premiumPct": -0.16299918500407573
+        },
+        {
+          "ts": "2026-12-06T18:01:50.304Z",
+          "premiumPct": -0.16299918500407573
+        },
+        {
+          "ts": "2026-12-06T18:45:43.322Z",
+          "premiumPct": -0.16299918500407573
+        }
+      ]
+    }
+  ]
+}
