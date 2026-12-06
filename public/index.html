@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xStock Premium Radar — Tokenized Stocks vs Wall Street</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="title-row">
+    <h1>📡 xStock Premium Radar</h1>
+    <div id="market-pill" class="pill unknown">US market: …</div>
+  </div>
+  <p class="subtitle">
+    Tokenized US stocks (xStocks) trade on-chain 24/7. This radar compares each
+    token's price on <strong>CoinGecko</strong> with its underlying stock on
+    <strong>Yahoo Finance</strong> and shows the live premium — plus the token's
+    footprint on <strong>Solana</strong> (supply &amp; holder concentration, straight from mainnet RPC).
+  </p>
+  <div id="closed-banner" class="banner hidden">
+    <strong>Wall Street is closed — the tokens are not.</strong>
+    The underlying prices below are frozen at the last US close, while xStocks keep
+    trading on-chain around the clock. Any premium you see now is the market pricing
+    overnight news, weekend sentiment and on-chain demand into the token alone.
+  </div>
+  <div class="meta-row">
+    <span id="updated">Loading data…</span>
+    <span id="source-health"></span>
+  </div>
+</header>
+
+<main>
+  <div class="cg-credit">Data powered by <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko API</a></div>
+  <div class="table-wrap">
+    <table id="assets">
+      <thead>
+        <tr>
+          <th data-sort="name">Asset</th>
+          <th data-sort="tokenPrice" class="num">Token price<br><span class="src">CoinGecko</span></th>
+          <th data-sort="underlyingPrice" class="num">Underlying<br><span class="src">Yahoo Finance</span></th>
+          <th data-sort="premium" class="num sorted">Premium %</th>
+          <th data-sort="change24hPct" class="num">24h %<br><span class="src">CoinGecko</span></th>
+          <th data-sort="volume24h" class="num">24h volume<br><span class="src">CoinGecko</span></th>
+          <th data-sort="marketCap" class="num">Market cap<br><span class="src">CoinGecko</span></th>
+          <th data-sort="supply" class="num">Supply on Solana<br><span class="src">Solana RPC</span></th>
+          <th data-sort="top20" class="num">Top-20 holders<br><span class="src">Solana RPC</span></th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+  <p class="footnote">
+    Premium = token price ÷ underlying price − 1. US market status uses regular
+    session hours (09:30–16:00 America/New_York, Mon–Fri; exchange holidays not modelled).
+    Holder concentration is served by the public Solana RPC, which rate-limits
+    <code>getTokenLargestAccounts</code> — when it throttles, the cell says so instead of guessing.
+    Click a row for the premium history and on-chain details.
+  </p>
+</main>
+
+<footer>
+  <p>Data powered by <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko API</a> ·
+     Underlying prices by Yahoo Finance · On-chain data from the Solana mainnet public RPC.
+     Nothing here is financial advice.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
