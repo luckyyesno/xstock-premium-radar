@@ -1,0 +1,1 @@
+{"description":"Dashboard tracking tokenized-stock (xStock) premiums vs their underlying US equities, with Solana on-chain supply and holder data.","engines":{"node":">=22"},"license":"MIT","main":"server.js","name":"xstock-premium-radar","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
